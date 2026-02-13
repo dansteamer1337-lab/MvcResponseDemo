@@ -1,0 +1,101 @@
+﻿@{
+    ViewData["Title"] = "Демонстрация различных типов ответов";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">ASP.NET Core MVC - Типы ответов</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white">
+                    <h3>Базовые ответы</h3>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/Text</strong> - Текстовый ответ
+                                <small class="text-muted d-block">text/plain</small>
+                            </div>
+                            <a href="/Test/Text" class="btn btn-sm btn-primary" target="_blank">Перейти</a>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/Html</strong> - HTML ответ
+                                <small class="text-muted d-block">text/html</small>
+                            </div>
+                            <a href="/Test/Html" class="btn btn-sm btn-primary" target="_blank">Перейти</a>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/Json</strong> - JSON ответ
+                                <small class="text-muted d-block">application/json</small>
+                            </div>
+                            <a href="/Test/Json" class="btn btn-sm btn-primary" target="_blank">Перейти</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h3>Специальные ответы</h3>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/File</strong> - Файловый ответ
+                                <small class="text-muted d-block">text/plain, скачивание файла</small>
+                            </div>
+                            <a href="/Test/File" class="btn btn-sm btn-success" target="_blank">Скачать</a>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/Status</strong> - Статус код 404
+                                <small class="text-muted d-block">404 Not Found</small>
+                            </div>
+                            <a href="/Test/Status" class="btn btn-sm btn-success" target="_blank">Перейти</a>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/Cookie</strong> - Установка куки
+                                <small class="text-muted d-block">Установка cookies</small>
+                            </div>
+                            <a href="/Test/Cookie" class="btn btn-sm btn-success" target="_blank">Перейти</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h3>Дополнительно</h3>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>/Test/CheckCookies</strong> - Проверка кук
+                                <small class="text-muted d-block">Просмотр установленных cookies</small>
+                            </div>
+                            <a href="/Test/CheckCookies" class="btn btn-sm btn-info" target="_blank">Перейти</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-info mt-4">
+        <h4>Информация о заголовках ответов:</h4>
+        <p>Откройте инструменты разработчика в браузере (F12) и перейдите на вкладку Network, чтобы увидеть заголовки ответов для каждого запроса.</p>
+    </div>
+</div>
